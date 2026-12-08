@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Goa",
+    "country": "India",
+    "description": "Enjoy beautiful beaches and exciting nightlife.",
+    "price": 12000,
+    "days": 3,
+    "image": "/Goa.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Manali",
+    "country": "India",
+    "description": "Explore mountains, snow and beautiful valleys.",
+    "price": 18000,
+    "days": 5,
+    "image": "/manali.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Kerala",
+    "country": "India",
+    "description": "Enjoy green landscapes and peaceful backwaters.",
+    "price": 15000,
+    "days": 4,
+    "image": "/Kerala.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Jaipur",
+    "country": "India",
+    "description": "Discover royal palaces and historic forts.",
+    "price": 10000,
+    "days": 3,
+    "image": "/jaipur.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Kashmir",
+    "country": "India",
+    "description": "Experience beautiful mountains and scenic lakes.",
+    "price": 22000,
+    "days": 6,
+    "image": "/kashmir.jpg"
+  }
+]

@@ -1,0 +1,585 @@
+/* =================================
+   GLOBAL CSS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #222;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+    background: #073b4c;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: #ffd166;
+}
+
+/* =================================
+   HERO
+================================= */
+
+.hero {
+    min-height: 380px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* =================================
+   BUTTON
+================================= */
+
+button {
+    background: #06a77d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* =================================
+   GENERAL PAGE
+================================= */
+
+.page {
+    width: 100%;
+    min-height: 450px;
+    padding: 40px 5%;
+}
+
+.page h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   DESTINATIONS GRID
+================================= */
+
+.page .destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+/* Destination Card */
+
+.page .destination-card {
+    width: 100%;
+    min-width: 0;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Destination Image */
+
+.page .destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.page .destination-card h2 {
+    margin-top: 12px;
+    color: #173b60;
+}
+
+.page .destination-card p {
+    margin-top: 8px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background: #073b4c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin-top: 10px;
+}
+
+/* =================================
+   CONTACT FORM
+================================= */
+
+.contact-form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* =================================
+   DAY 28 - TOUR PACKAGES
+================================= */
+
+.tour-packages-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.tour-packages-section>h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.package-subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Package Filter */
+
+.package-filter-section {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: #f4f7fb;
+    border-radius: 12px;
+}
+
+.filter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.filter-box label {
+    font-weight: 600;
+}
+
+.filter-box select {
+    padding: 11px;
+    min-width: 170px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.clear-filter-btn,
+.package-details-btn {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #087f8c;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.clear-filter-btn:hover,
+.package-details-btn:hover {
+    background: #055d68;
+}
+
+.package-count {
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* Package Grid */
+
+.tour-package-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+/* Package Card */
+
+.tour-package-card {
+    position: relative;
+    min-width: 0;
+    text-align: left;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e2e2e2;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.tour-package-card:hover {
+    transform: translateY(-5px);
+}
+
+.tour-package-card h2 {
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+.tour-package-card h3 {
+    color: #087f8c;
+    font-size: 24px;
+}
+
+.tour-package-card p {
+    color: #555;
+}
+
+.tour-package-card ul {
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+/* Package Badge */
+
+.package-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #e0f5f4;
+    color: #087f8c;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Package Details */
+
+.package-details-panel {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: left;
+    background: #f0f9ff;
+    border: 1px solid #c8e7f5;
+    border-radius: 12px;
+}
+
+.package-details-panel h2 {
+    color: #087f8c;
+}
+
+.package-details-panel li {
+    margin: 10px 0;
+}
+
+.close-details-btn {
+    float: right;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+.no-packages-message {
+    margin: 30px auto;
+    padding: 30px;
+    background: #fff4f4;
+    border-radius: 12px;
+}
+
+/* =================================
+   DAY 29 - FAVORITES
+================================= */
+
+.favorite-btn {
+    background: #fff0f3;
+    color: #e63946;
+    border: 1px solid #e63946;
+    padding: 10px 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background: #e63946;
+    color: white;
+}
+
+.empty-favorites {
+    text-align: center;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.empty-favorites h2 {
+    color: #073b4c;
+    margin-bottom: 15px;
+}
+
+.empty-favorites p {
+    color: #555;
+    margin: 10px 0;
+}
+
+/* =================================
+   DAY 31 - RESPONSIVE DESIGN
+================================= */
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    /* Destinations */
+
+    .page .destination-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    /* Tour Packages */
+
+    .tour-package-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Header */
+
+    .header {
+        justify-content: center;
+    }
+
+    .header nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 90px 20px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    /* Header Navigation */
+
+    .header {
+        flex-direction: column;
+        padding: 15px 10px;
+        text-align: center;
+    }
+
+    .header nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: 300px;
+        padding: 75px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    /* General Page */
+
+    .page {
+        padding: 20px 12px;
+    }
+
+    /* Destinations */
+
+    .page .destination-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .page .destination-card img {
+        height: 200px;
+    }
+
+    /* Tour Packages */
+
+    .tour-packages-section {
+        padding: 25px 12px;
+    }
+
+    .tour-packages-section>h1 {
+        font-size: 26px;
+    }
+
+    .tour-package-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .tour-package-card {
+        padding: 18px;
+    }
+
+    /* Package Filter */
+
+    .package-filter-section {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 15px;
+    }
+
+    .filter-box {
+        width: 100%;
+    }
+
+    .filter-box select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .clear-filter-btn {
+        width: 100%;
+    }
+
+    /* Package Details */
+
+    .package-details-panel {
+        padding: 15px;
+    }
+
+    /* Contact Form */
+
+    .contact-form {
+        width: 100%;
+        padding: 0 5px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: 20px 12px;
+    }
+
+    /* Favorites */
+
+    .empty-favorites {
+        margin: 25px auto;
+        padding: 20px 10px;
+    }
+
+    /* Book Now Button */
+
+    .book-now-btn {
+        width: 100%;
+        padding: 12px;
+        background: #06a77d;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .book-now-btn:hover {
+        background: #087f8c;
+    }
+
+    .book-now-btn {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        background-color: #06a77d;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .book-now-btn:hover {
+        background-color: #087f8c;
+    }
+
+}

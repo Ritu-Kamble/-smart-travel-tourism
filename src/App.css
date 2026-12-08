@@ -1,0 +1,140 @@
+/* Main Page */
+.page {
+  padding: 30px;
+  text-align: center;
+}
+
+.page h1 {
+  margin-bottom: 30px;
+  color: #17324d;
+}
+
+/* Destination Cards Container */
+.destination-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual Card */
+.destination-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+  text-align: left;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Destination Images */
+.destination-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.destination-card h2 {
+  color: #17324d;
+  margin: 15px;
+}
+
+.destination-card p {
+  margin: 10px 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Package List */
+.destination-card ul {
+  padding-left: 35px;
+  color: #555;
+}
+
+.destination-card li {
+  margin: 7px 0;
+}
+
+/* Empty Message */
+.empty-message {
+  color: #777;
+  font-size: 18px;
+  margin: 30px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .destination-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .page {
+    padding: 15px;
+  }
+
+  .destination-container {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-card img {
+    height: 200px;
+  }
+
+  /* Fix Destination Card Layout */
+
+  .destination-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 20px auto !important;
+    padding: 10px !important;
+    box-sizing: border-box !important;
+  }
+
+  .destination-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  .destination-card img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    position: static !important;
+  }
+
+  /* Tablet */
+  @media (max-width: 900px) {
+    .destination-container {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+  }
+
+  /* Mobile */
+  @media (max-width: 600px) {
+    .destination-container {
+      grid-template-columns: 1fr !important;
+    }
+
+    .destination-card img {
+      height: 200px !important;
+    }
+  }
+}

@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #222;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #087f8c, #064e64);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* Destination Section */
+.destination-section {
+  padding: 40px 6%;
+}
+
+.destination-section h1 {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #123c56;
+}
+
+.section-description {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Destination Cards */
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.destination-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+}
+
+.destination-image {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.destination-content {
+  padding: 20px;
+}
+
+.destination-content h2 {
+  margin-bottom: 10px;
+  color: #087f8c;
+}
+
+.destination-content p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.destination-content h3 {
+  margin-bottom: 15px;
+  color: #137b43;
+}
+
+.destination-content button {
+  background: #087f8c;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.destination-content button:hover {
+  background: #065b66;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .destination-section {
+    padding: 30px 5%;
+  }
+}
